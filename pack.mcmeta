@@ -1,0 +1,15 @@
+{
+  "pack": {
+    "pack_format": 104,
+    "description": "Sm64EntityViewer : noms et icônes des œufs",
+    "supported_formats": {
+      "min_inclusive": 97,
+      "max_inclusive": 104
+    },
+    "min_format": 97,
+    "max_format": [
+      104,
+      0
+    ]
+  }
+}
